@@ -31,7 +31,12 @@ pub type DynClients = HashMap<&'static str, Box<dyn InferencePlugin>>;
     server(
         crate_namespace = "burn_lm_parrot",
         server_type = "ParrotServer<InferenceBackend>",
+    ),
+    server(
+        crate_namespace = "burn_lm_qwen3",
+        server_type = "Qwen3Server<InferenceBackend>",
     )
+
 )]
 #[derive(Debug)]
 pub struct Registry {
